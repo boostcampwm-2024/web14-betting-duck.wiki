@@ -12,8 +12,8 @@
 - [컨벤션 및 템플릿](컨벤션)
 
 # 🔭 기술 공유
-- [Package를 선택하는 기준](Package를-선택하는-기준)
-- [Nextjs가 구려요](Nextjs-suck)
+- [[정민] Package를 선택하는 기준](Package를-선택하는-기준)
+- [[정민] Nextjs가 구려요](Nextjs-suck)
 
 # 회의록
 - [10월 28일 | FE: 프로젝트 기술 고민](10월-28일-FE-회의)
