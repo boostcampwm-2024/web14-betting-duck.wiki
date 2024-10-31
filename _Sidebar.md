@@ -7,7 +7,7 @@
 # 📌 프로젝트 문서
 - [🏠 홈 페이지](Home)
 - [🔒 그라운드 룰](그라운드-룰)
-- [디자인](https://www.figma.com/design/G7rC9PmXC2tigM6xk6TgRS/boostcamp_web14_betting_duck?node-id=0-1&t=vByrabdPX8jvsm6l-1);
+- [🪅 디자인](https://www.figma.com/design/G7rC9PmXC2tigM6xk6TgRS/boostcamp_web14_betting_duck?node-id=0-1&t=vByrabdPX8jvsm6l-1)
 
 # 🗃 팀 룰
 - [컨벤션 및 템플릿](컨벤션)
