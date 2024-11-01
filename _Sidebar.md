@@ -1,20 +1,21 @@
+- [홈 페이지](Home)
+
 # 소개
-- [⛳️ 우리 팀의 목표](목표)
-- [📖 프로젝트 소개](프로젝트-소개)
-- [🔩 FE 기술스택 소개](FE-기술스택-소개)
-- [🔩 BE 기술스택 소개](BE-기술스택-소개)
-- [👯 팀원 소개](팀원-소개)
-- [백로그](백-로그)
+- [우리 팀의 목표](목표)
+- [프로젝트 소개](프로젝트-소개)
+- [FE 기술스택 소개](FE-기술스택-소개)
+- [BE 기술스택 소개](BE-기술스택-소개)
+- [팀원 소개](팀원-소개)
 
-# 📌 프로젝트 문서
-- [🏠 홈 페이지](Home)
-- [🪅 디자인](https://www.figma.com/design/G7rC9PmXC2tigM6xk6TgRS/boostcamp_web14_betting_duck?node-id=0-1&t=vByrabdPX8jvsm6l-1)
+# 프로젝트 문서
+- [디자인(figma)](https://www.figma.com/design/G7rC9PmXC2tigM6xk6TgRS/boostcamp_web14_betting_duck?node-id=0-1&t=vByrabdPX8jvsm6l-1)
+- [프로젝트 백로그](백-로그)
 
-# 🗃 팀 룰
+# 팀 룰
 - [컨벤션 및 템플릿](컨벤션)
 - [그라운드 룰](그라운드-룰)
 
-# 🔭 기술 공유
+# 기술 공유
 - [[정민] Package를 선택하는 기준](Package를-선택하는-기준)
 - [[정민] Nextjs가 구려요](Nextjs-suck)
 - [[정민] 브라우저에서 렌더가 일어나는 방식](browser-render)
