@@ -18,6 +18,7 @@
 - [[정민] Package를 선택하는 기준](Package를-선택하는-기준)
 - [[정민] Nextjs가 구려요](Nextjs-suck)
 - [[정민] 브라우저에서 렌더가 일어나는 방식](browser-render)
+- [[지호] commit message에 이슈 번호 추가 자동화 하기](commit-message에-이슈-번호-추가-자동화-하기)
 
 # 회의록
 - [10월 28일 | FE: 프로젝트 기술 고민](10월-28일-FE-회의)
