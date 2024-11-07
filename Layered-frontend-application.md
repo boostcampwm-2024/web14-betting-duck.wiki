@@ -34,7 +34,7 @@ Infrastructure 는 외부 시스템과의 통신을 담당하는 모듈들이 �
 
 ## Domain Object
 
-```
+```jsx
 export class CountryPayment {
     private readonly _currencySign: string;
     private readonly algorithm: RoundUpStrategy;
