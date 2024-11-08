@@ -11,6 +11,7 @@
 # 프로젝트 문서
 - [디자인(figma)](https://www.figma.com/design/G7rC9PmXC2tigM6xk6TgRS/boostcamp_web14_betting_duck?node-id=0-1&t=vByrabdPX8jvsm6l-1)
 - [프로젝트 백로그](백-로그)
+- [API 명세서](API-명세서)
 
 # 팀 룰
 - [컨벤션 및 템플릿](컨벤션)
