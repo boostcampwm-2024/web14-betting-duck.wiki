@@ -23,6 +23,7 @@
 - [[정민] 브라우저에서 렌더가 일어나는 방식](browser-render)
 - [[정민] Layered frontend application](Layered-frontend-application)
 - [[지호] commit message에 이슈 번호 추가 자동화 하기](commit-message에-이슈-번호-추가-자동화-하기)
+- [[정민] 채팅 시스템을 위한 IRC 프로토콜](internet-relay-chat-protocl)
 
 # 회의록
 - [10월 28일 | FE: 프로젝트 기술 고민](10월-28일-FE-회의)
