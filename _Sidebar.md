@@ -25,6 +25,9 @@
 - [[지호] commit message에 이슈 번호 추가 자동화 하기](commit-message에-이슈-번호-추가-자동화-하기)
 - [[정민] 채팅 시스템을 위한 IRC 프로토콜](internet-relay-chat-protocl)
 
+# Postmortem
+- [[error] Cannot find package 'prettier-plugin-tailwindcss’]
+
 # 회의록
 - [10월 28일 | FE: 프로젝트 기술 고민](10월-28일-FE-회의)
 - [10월 28일 | BE: 프로젝트 기술 고민](10월-28일-BE-회의)
