@@ -26,7 +26,7 @@
 - [[정민] 채팅 시스템을 위한 IRC 프로토콜](internet-relay-chat-protocl)
 
 # Postmortem
-- [[error] Cannot find package 'prettier-plugin-tailwindcss’]
+- [[error] Cannot find package 'prettier-plugin-tailwindcss’]()
 
 # 회의록
 - [10월 28일 | FE: 프로젝트 기술 고민](10월-28일-FE-회의)
