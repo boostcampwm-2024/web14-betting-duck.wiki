@@ -25,7 +25,7 @@
 - [[지호] commit message에 이슈 번호 추가 자동화 하기](commit-message에-이슈-번호-추가-자동화-하기)
 - [[정민] 채팅 시스템을 위한 IRC 프로토콜](internet-relay-chat-protocl)
 
-# Postmortem
+# 트러블슈팅
 ## ‣ FE
 - [[error] Cannot find package 'prettier-plugin-tailwindcss'](241111-cannot-find-package-'prettier-plugin-tailwindcss')
 
