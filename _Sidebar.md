@@ -30,7 +30,6 @@
 - [[error] Cannot find package 'prettier-plugin-tailwindcss'](241111-cannot-find-package-'prettier-plugin-tailwindcss')
 
 ## ‣ BE
-- [[error] nestjs에서 .env 파일의 환경 변수를 불러오지 못하는 문제](241110)
 
 
 # 회의록
