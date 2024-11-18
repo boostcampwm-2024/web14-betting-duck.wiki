@@ -25,6 +25,7 @@
 - [[지호] commit message에 이슈 번호 추가 자동화 하기](commit-message에-이슈-번호-추가-자동화-하기)
 - [[정민] 채팅 시스템을 위한 IRC 프로토콜](internet-relay-chat-protocl)
 - [[석호] Redis에서의 트랜잭션](Redis에서의-트랜잭션)
+- [[동교] Redis에서 O(N) 관련 명령어는 주의하기 (Redis-O(N)-command)
 
 # 트러블슈팅
 ## ‣ 공통
