@@ -27,6 +27,8 @@
 - [[석호] Redis에서의 트랜잭션](Redis에서의-트랜잭션)
 
 # 트러블슈팅
+## ‣ 공통
+- [브랜치에서 push 했는데 dev로 바로 병합된다?](241118-remote)
 ## ‣ FE
 - [[error] Cannot find package 'prettier-plugin-tailwindcss'](241111-cannot-find-package-'prettier-plugin-tailwindcss')
 
