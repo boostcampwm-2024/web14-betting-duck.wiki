@@ -33,7 +33,7 @@
 - [[error] Cannot find package 'prettier-plugin-tailwindcss'](241111-cannot-find-package-'prettier-plugin-tailwindcss')
 
 ## ‣ BE
-- [[error] NestJS에서의 WebSocketGateway 싱글톤 이슈 ](241119)
+- [[error] NestJS에서의 @Injectable() - WebSocketGateway 싱글톤 이슈](241119-Injectable)
 
 
 # 회의록
