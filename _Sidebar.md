@@ -26,6 +26,7 @@
 - [[정민] 채팅 시스템을 위한 IRC 프로토콜](internet-relay-chat-protocl)
 - [[석호] Redis에서의 트랜잭션](Redis에서의-트랜잭션)
 - [[동교] Redis에서 O(N) 관련 명령어는 주의하기](Redis-O(N)-command)
+- [[동교] 실시간 베팅에서 레디스 원자성 테스트](Redis-concurrency-test)
 
 # 트러블슈팅
 ## ‣ 공통
