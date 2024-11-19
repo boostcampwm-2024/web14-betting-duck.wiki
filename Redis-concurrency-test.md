@@ -61,7 +61,7 @@ async function run() {
   const updatePromises:Promise<void>[] = [];
   const updateCount = 1000000;
 
-  //
+  //100만 번 호출
   for (let i = 0; i < updateCount; i++) {
     updatePromises.push(redisManager.updateBetOption(roomID, option, betAmount));
   }
@@ -100,7 +100,7 @@ run().catch(console.error);
 
 ```
 
-10만 번의 카운트를 통해 업데이트를 실행하고 결과를 확인했다.
+100만 번의 카운트를 통해 업데이트를 실행하고 결과를 확인했다.
 
 기대 값은 `expectBetAmount = 100,000*10 `, `expectParticipants = 100,000*1` 이다
 
