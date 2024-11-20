@@ -31,6 +31,9 @@
 # 트러블슈팅
 ## ‣ 공통
 - [브랜치에서 push 했는데 dev로 바로 병합된다?](241118-remote)
+- [Cross-Origin WebSocket에서 쿠키 전송 문제: 삽질 기록과 해결](241120-cookie-websocket)
+
+
 ## ‣ FE
 - [[error] Cannot find package 'prettier-plugin-tailwindcss'](241111-cannot-find-package-'prettier-plugin-tailwindcss')
 
