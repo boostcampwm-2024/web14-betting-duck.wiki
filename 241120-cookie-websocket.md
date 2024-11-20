@@ -3,7 +3,7 @@
 #### J221 정동교, J262 최정민
 
 ## 문제 상황
-로컬 환경에서 배포된 서버의 Backend의 WebSocket으로 접근하는 상황이었다.
+로컬 환경에서 배포된 서버 Backend의 WebSocket으로 접근하는 상황이었다.
 인증 정보를 쿠키로 전달하려 했지만, WebSocket 연결이 완료되지 못했다.
 
 > bet.gateway.ts
@@ -138,7 +138,29 @@ handleConnection(client: Socket) {
 
 
 ### 추가로 참고하면 좋을 사항
-http→websocket upgrade를 위한 handshake http 요청에는 custom header를 달 수 없다 !
+
+토큰을 이용한 방식으로 처리할 때 가장 처음 custom header를 사용했다.
+
+> FE
+```ts
+const socket = io(SOCKET_URL + options.url, {
+  transports: ["websocket"],
+  extraHeaders: {
+    Authorization: `Bearer ${accessToken}`, // 커스텀 헤더 만들기
+  },
+  withCredentials: true,
+```
+> BE
+```ts
+  handleConnection(client: Socket) {
+    try {
+      const authorizationHeader = client.handshake.headers.authorization;
+    ...
+```
+
+하지만 http→websocket upgrade를 위한 handshake http 요청에는 custom header를 달 수 없다!
+
+
 이와 관련된 참고자료
 > https://socket.io/docs/v4/server-socket-instance/#sockethandshake
 
