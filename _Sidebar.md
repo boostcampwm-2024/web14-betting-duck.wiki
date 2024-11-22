@@ -28,6 +28,7 @@
 - [[동교] Redis에서 O(N) 관련 명령어는 주의하기](Redis-O(N)-command)
 - [[동교] 실시간 베팅에서 레디스 원자성 테스트](Redis-concurrency-test)
 - [[석호] Redis Streams 구현(작성중)](Redis-Streams-구현)
+- [[지호] 비교적 정적인 UI에서의 불필요한 리렌더링 방지 - React.memo를 통한 메모이제이션](불필요한-리렌더링-방지-React.memo를-이용한-메모이제이션)
 
 # 트러블슈팅
 ## ‣ 공통
