@@ -39,6 +39,7 @@
 
 ## ‣ FE
 - [[error] Cannot find package 'prettier-plugin-tailwindcss'](241111-cannot-find-package-'prettier-plugin-tailwindcss')
+- [소켓 이벤트가 무한리필 되는 문제 해결하기](소켓-이벤트가-무한리필-되는-문제-해결하기)
 
 ## ‣ BE
 - [[error] NestJS에서의 @Injectable() - WebSocketGateway 싱글톤 이슈](241119-Injectable)
