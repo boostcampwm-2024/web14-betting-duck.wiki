@@ -290,7 +290,7 @@ Entry가 Stream에 추가되는 순간 xread 메소드는 즉시 이를 처리�
     `readStream` 메소드 내부에서 `signal.aborted`가 `true`가 됨을 확인하는 순간 `return`을 하게되고, 반환값을 `resolve`로 처리하게 된다.
     
 
-**코드**
+### **코드**
 
 ```tsx
 async xread(count: number, streamKey: string, blockTime: number) {
@@ -365,3 +365,212 @@ async xread(count: number, streamKey: string, blockTime: number) {
     );
   }
 ```
+
+### Trouble Shooting
+
+1. 이벤트 리스너 해제 문제
+    
+    ```bash
+    (node:570) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 message listeners added to [Commander]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+    (Use `node --trace-warnings ...` to show where the warning was created)
+    ```
+    
+    위 에러는 이벤트 리스너의 등록이 계속되어 메모리 누수가 일어난다는 경고이다.
+    
+    실제로 코드의 `abortHandler`에서 `this.consumer`의 리스너를 제거하는 로직이 빠져있었다
+    
+    따라서 `abortHandler` 콜백을 다음과 같이 수정하였다.
+    
+    ```tsx
+    const abortHandler = () => {
+        signal.removeEventListener("abort", abortHandler);
+        this.consumer.off("message", handleMessage); // cosumer에 대한 이벤트 리스너 해제
+        resolve();
+    };
+    ```
+    
+2. publisher와 client가 동일한 때 문제
+    
+    ```bash
+    
+    ReplyError: ERR Can't execute 'lpop': only (P|S)SUBSCRIBE / (P|S)UNSUBSCRIBE / PING / QUIT / RESET are allowed in this context
+        at parseError (/app/db_proxy/node_modules/.pnpm/redis-parser@3.0.0/node_modules/redis-parser/lib/parser.js:179:12)
+        at parseType (/app/db_proxy/node_modules/.pnpm/redis-parser@3.0.0/node_modules/redis-parser/lib/parser.js:302:14) {
+      command: { name: 'lpop', args: [ 'stream:users' ] }
+    }
+    ```
+    
+    위의 에러는 redis pub/sub을 이용한 이벤트 처리 콜백 내부에서 redis에 대한 정보를 업데이트 하려고 시도할 때, 발생하는 오류이다.
+    
+    redis를 이용할 때, 하나의 redis client가 command를 실행하는 역할과, publisher/consumer 역할을 동시에 수행할 수 없다.
+    
+    따라서 client와 consumer의 설정을 분리하였다.
+    
+    ```tsx
+    // redis.config.ts
+    
+    export const redisConfig = async (
+      configService: ConfigService,
+    ): Promise<RedisModuleOptions> => {
+      const REDIS_HOSTNAME =
+        configService.get<string>("REDIS_HOSTNAME") || "localhost";
+      const REDIS_PORT = configService.get<number>("REDIS_PORT") || 6379;
+    
+      return {
+        config: [
+          {
+            namespace: "default", // client
+            host: REDIS_HOSTNAME,
+            port: REDIS_PORT,
+          },
+          {
+            namespace: "publisher",
+            host: REDIS_HOSTNAME,
+            port: REDIS_PORT,
+          },
+          {
+            namespace: "consumer",
+            host: REDIS_HOSTNAME,
+            port: REDIS_PORT,
+          },
+        ],
+      };
+    };
+    
+    ```
+    
+    위와 같이 default, publisher, consumer를 `namespace`를 이용하여 분리해준다.
+    
+
+## 개선하기: ACK
+
+진행하다보니 Redis Streams 보다는 Message Queue에 유사한 방식으로 구현되가고 있다.
+
+이번에 개선할 부분은 메시지 처리에 대한 상태관리이다.
+
+현재 Consumer가 Redis의 Stream에서 Entry를 소비된 이후에는 어떤 처리도 하고있지않다.
+
+이는 즉 Entry 소비되는 동시에 적절히 처리되었다고 판단한다는 의미이다.
+
+하지만 만약 Entry가 소비되었지만 Consumer가 적절히 처리하지 못하였다면 어떻게 해야할까?
+
+이와 관련하여 일반적인 Message Queue에서는 다음 방식을 따른다.
+
+```
+// 일반적인 상황
+1. Consumer가 Message 소비 
+2. Message 처리 이후 ACK 응답 
+
+// Message 처리 실패 시 
+1. Consumer가 Message 소비 
+2. Message 처리 실패 ACK 응답X
+3. ACK Timeout을 넘기게 되면, Message Queue에서 해당 Message를 다시 Queue에 삽입
+4. 여러번의 재시도에도 Message가 정상처리되지 않으면 Dead Letter Queue (DLQ)로 이동
+```
+
+하지만 Redis Streams에서는 ACK Timeout 된 Entry에 대한, 자동 재시도 로직이 존재하지 않는다.
+
+Consumer가 직접 XPENDING 명령을 통해 ACK되지 않은 Entry를 확인하고, XCLAIM을 통해 재할당해야한다.
+
+### 구현 방법?
+
+위에서 알 수 있듯이 Redis Streams에서는 자동 재시도 로직이 없기에, 일반적인 ACK 메커니즘을 사용하기로 하였다.
+
+여기서 문제는 실제로 Message Queue를 운영하는 서버가 존재하는 것이 아닌, Redis List를 이용하여 구현했기 때문에 ACK Timeout을 수행할 주체가 애매해진다.
+
+**Timeout 처리 방식**
+
+1. Timeout 검사를 위한 스케줄러 방식
+    
+    consumer의 NestJS 서버에서 스케줄러를 이용하여 주기적으로 Timeout된 Entry 검사를 진행한다.
+    
+    Timeout된 Entry를 다시 Stream으로 이동시킨다.
+    
+2. Redis의 TTL과 Lua 스크립트의 활용
+    
+    Redis는 키에 TTL 설정이 가능하다.
+    
+    이 기능을 Lua 스크립트와 조합하여 TTL이 만료되었을 때, 해당 Entry를 다시 Stream으로 이동시는 작업이 가능하다.
+    
+
+→ 현재 consumer 서버의 수평적 확장을 고려하고 있기에 1번 방식 사용 시, 여러 개의 스케줄러가 동시에 작동될 수 있을 것이라 예상했다. 또한 consumer 서버의 의존성을 최대한 줄이기 위해 2번 방식을 사용하기로 결정하였다.
+
+### 구현
+
+1. xack 구현
+    
+    가장 먼저 xread에서 consumer가 소비한 Entry를 Pending Entry List(PEL)로 이동하도록 구현하였다.
+    
+    ```tsx
+    // xread 일부분
+    if (entryKey) {
+    		const fields = await this.client.hgetall(entryKey);
+    		if (fields.event_status === "pending") {
+    			// PEL에 entry ID 추가
+    			await this.client.rpush(pelKey, entryKey);
+    			// event_status와 event_retries 업데이트
+    			await this.client.hset(entryKey, "event_status", "processing");
+    			await this.client.hincrby(entryKey, "event_retries", 1);
+    			entries.push([entryKey, fields]);
+    			}
+    }
+    ```
+    
+    PEL은 Redis List으로 구성했다.
+    
+    이후 xack 메소드를 구현했다.
+    
+    ```tsx
+    async _xack(streamKey: string, entryKey: string) {
+        const pelKey = `${streamKey}:pel`;
+        await this.client.lrem(pelKey, 1, entryKey);
+        await this.client.hset(entryKey, "event_status", "acknowledged");
+      }
+    ```
+    
+    PEL에서 Entry를 제거하고 `event_status` 를 acknowledged로 업데이트 해준다.
+    
+2. ACK Timeout 구현
+    
+    xread 시, 해당 Entry에 대해 TTL을 가진 해시키를 Redis에 생성하도록 하였다.
+    
+    ```tsx
+    // xread 일부분
+    if (entryKey) {
+    		const fields = await this.client.hgetall(entryKey);
+    		if (fields.event_status === "pending") {
+    				await this.client.rpush(pelKey, entryKey);
+    				// TTL 키 설정
+            await this.client.set(`${pelKey}:${entryKey}`, "pending", "EX", 60);
+    
+            await this.client.hset(entryKey, "event_status", "processing");
+            await this.client.hincrby(entryKey, "event_retries", 1);
+            entries.push([entryKey, fields]);
+    		}
+    }
+    ```
+    
+    그리고 PEL을 확인하고 TTL을 가진 해시키를 확인하여 `acknowledged` 되지 않은 Entry를 다시 Stream에 넣는 lua 스크립트를 작성하였다.
+    
+    ```lua
+    -- redis timeout scheduler
+    local streamKey = 'stream:' .. KEYS[1]
+    local pelKey = streamKey .. ':pel'
+    
+    -- pel 확인 스크립트
+    local message = redis.call('LINDEX', pelKey, 0)
+    if message then
+        if redis.call('EXISTS', pelKey .. message) ~= 1 then
+            redis.call('RPOPLPUSH', pelKey, streamKey)
+            redis.call("HSET", message, 'event_status', 'pending')
+        end
+    end
+    
+    -- EXECUTE COMMAND : redis-cli --eval ./test_key.lua users
+    ```
+    
+    위의 lua 스크립트를 Redis 서버의 crontab을 이용하여 스케줄링한다.
+    
+    ```bash
+    * * * * * /bin/bash -c "redis-cli --eval redis-timeout-scheduler.lua users"
+    ```
