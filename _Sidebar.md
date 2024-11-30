@@ -11,8 +11,8 @@
 ## 𝐏𝐫𝐨𝐣𝐞𝐜𝐭 𝐃𝐨𝐜𝐮𝐦𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧
 - [프로젝트 백로그](백-로그)
 - [회의 기록](회의-기록)
-- [[링크]디자인(figma)](https://www.figma.com/design/G7rC9PmXC2tigM6xk6TgRS/boostcamp_web14_betting_duck?node-id=0-1&t=vByrabdPX8jvsm6l-1)
-- [[링크]API 명세서](https://www.notion.so/API-6c22399d905f4bd48c9af20e6a0aac36?pvs=4)
+- [[🔗] 디자인(figma)](https://www.figma.com/design/G7rC9PmXC2tigM6xk6TgRS/boostcamp_web14_betting_duck?node-id=0-1&t=vByrabdPX8jvsm6l-1)
+- [[🔗] API 명세서](https://www.notion.so/API-6c22399d905f4bd48c9af20e6a0aac36?pvs=4)
 
 ## 𝐓𝐞𝐚𝐦 𝐑𝐮𝐥𝐞𝐬
 - [협업 컨벤션](협업-컨벤션)
