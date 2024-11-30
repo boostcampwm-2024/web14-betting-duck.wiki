@@ -40,10 +40,6 @@
 - [[FE] 소켓 이벤트가 무한리필 되는 문제 해결하기](소켓-이벤트가-무한리필-되는-문제-해결하기)
 - [[BE] NestJS에서의 @Injectable() - WebSocketGateway 싱글톤 이슈](241119-Injectable)
 
-## 멘토님 미팅 기록
-- [10월 28일 | 킥오프 미팅](10월-28일-킥오프-미팅)
-- [10월 31일 | 멘토링 일지](10월-31일-멘토링)
-
 ## 📎 𝐑𝐞𝐟𝐞𝐫𝐞𝐧𝐜𝐞 𝐋𝐢𝐧𝐤𝐬
 - [유저 스토리는 무엇인가?](https://yozm.wishket.com/magazine/detail/754/)
 - [GitFlow vs Trunk-based 협업 방식](https://youtu.be/EV3FZ3cWBp8?si=n-of5AOkCgzYJduu)
