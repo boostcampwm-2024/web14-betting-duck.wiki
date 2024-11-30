@@ -9,9 +9,10 @@
 - [팀원 소개](팀원-소개)
 
 # 프로젝트 문서
-- [디자인(figma)](https://www.figma.com/design/G7rC9PmXC2tigM6xk6TgRS/boostcamp_web14_betting_duck?node-id=0-1&t=vByrabdPX8jvsm6l-1)
 - [프로젝트 백로그](백-로그)
-- [API 명세서](https://www.notion.so/API-6c22399d905f4bd48c9af20e6a0aac36?pvs=4)
+- [회의 기록](회의-기록)
+- [🔗디자인(figma)](https://www.figma.com/design/G7rC9PmXC2tigM6xk6TgRS/boostcamp_web14_betting_duck?node-id=0-1&t=vByrabdPX8jvsm6l-1)
+- [🔗API 명세서](https://www.notion.so/API-6c22399d905f4bd48c9af20e6a0aac36?pvs=4)
 
 # 팀 룰
 - [컨벤션 및 템플릿](컨벤션)
@@ -75,7 +76,3 @@
 
 # 회고
 - [11월 1일 | Week1 회고](Week1-회고)
-
-# 마스터클래스
-- [11월 1일 | Week1 마스터클래스](1주차-마스터클래스)
-- [11월 6일 | Week2 마스터클래스](2주차-마스터클래스)
