@@ -44,5 +44,13 @@
 - [10월 28일 | 킥오프 미팅](10월-28일-킥오프-미팅)
 - [10월 31일 | 멘토링 일지](10월-31일-멘토링)
 
-## 𝐑𝐞𝐟𝐞𝐫𝐞𝐧𝐜𝐞
+## 𝐑𝐞𝐟𝐞𝐫𝐞𝐧𝐜𝐞 𝐋𝐢𝐧𝐤
 - [유저 스토리는 무엇인가?](https://yozm.wishket.com/magazine/detail/754/)
+- [GitFlow vs Trunk-based 협업 방식](https://youtu.be/EV3FZ3cWBp8?si=n-of5AOkCgzYJduu)
+- [The Front End Developer/Engineer Handbook 2024](https://frontendmasters.com/guides/front-end-handbook/2024/)
+- [코드 리뷰 in 뱅크샐러드 개발 문화](https://blog.banksalad.com/tech/banksalad-code-review-culture/)
+- [Optimize Largest Contentful Paint](https://web.dev/articles/optimize-lcp?hl=ko)
+- [The Looper Mini Web Machine](https://www.youtube.com/watch?v=vwgihljM2e4&t=2s)
+- [Best practices for fonts](https://web.dev/articles/font-best-practices)
+- [React Folder Structure in 5 Steps [2024]](https://www.robinwieruch.de/react-folder-structure/)
+- [Speeding up the JavaScript ecosystem - The barrel file debacle](https://marvinh.dev/blog/speeding-up-javascript-ecosystem-part-7/)
