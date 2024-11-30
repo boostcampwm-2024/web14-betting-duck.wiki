@@ -1,24 +1,24 @@
-## 𝐇𝐨𝐦𝐞
+## 🏠 𝐇𝐨𝐦𝐞
 - [홈 페이지](Home)
 
-## 𝐈𝐧𝐭𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧
+## 🙌 𝐈𝐧𝐭𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧
 - [우리 팀의 목표](목표)
 - [프로젝트 소개](프로젝트-소개)
 - [FE 기술스택 소개](FE-기술스택-소개)
 - [BE 기술스택 소개](BE-기술스택-소개)
 - [팀원 소개](팀원-소개)
 
-## 𝐏𝐫𝐨𝐣𝐞𝐜𝐭 𝐃𝐨𝐜𝐮𝐦𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧
+## 📄 𝐏𝐫𝐨𝐣𝐞𝐜𝐭 𝐃𝐨𝐜𝐮𝐦𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧
 - [프로젝트 백로그](백-로그)
 - [회의 기록](회의-기록)
-- [[🔗] 디자인(figma)](https://www.figma.com/design/G7rC9PmXC2tigM6xk6TgRS/boostcamp_web14_betting_duck?node-id=0-1&t=vByrabdPX8jvsm6l-1)
-- [[🔗] API 명세서](https://www.notion.so/API-6c22399d905f4bd48c9af20e6a0aac36?pvs=4)
+- [[📎] 디자인(figma)](https://www.figma.com/design/G7rC9PmXC2tigM6xk6TgRS/boostcamp_web14_betting_duck?node-id=0-1&t=vByrabdPX8jvsm6l-1)
+- [[📎] API 명세서](https://www.notion.so/API-6c22399d905f4bd48c9af20e6a0aac36?pvs=4)
 
-## 𝐓𝐞𝐚𝐦 𝐑𝐮𝐥𝐞𝐬
+## 🤝 𝐓𝐞𝐚𝐦 𝐑𝐮𝐥𝐞𝐬
 - [협업 컨벤션](협업-컨벤션)
 - [그라운드 룰](그라운드-룰)
 
-## 𝐓𝐞𝐜𝐡𝐧𝐢𝐜𝐚𝐥 𝐒𝐡𝐚𝐫𝐢𝐧𝐠
+## 🎁 𝐓𝐞𝐜𝐡𝐧𝐢𝐜𝐚𝐥 𝐒𝐡𝐚𝐫𝐢𝐧𝐠
 - [[정민] Package를 선택하는 기준](Package를-선택하는-기준)
 - [[정민] Nextjs가 구려요](Nextjs-suck)
 - [[정민] 브라우저에서 렌더가 일어나는 방식](browser-render)
@@ -32,7 +32,7 @@
 - [[지호] 비교적 정적인 UI에서의 불필요한 리렌더링 방지 - React.memo를 통한 메모이제이션](불필요한-리렌더링-방지-React.memo를-이용한-메모이제이션)
 - [[석호] SSL 인증서 발급 및 적용](SSL-인증서-발급-및-적용)
 
-## 𝐓𝐫𝐨𝐮𝐛𝐥𝐞𝐬𝐡𝐨𝐨𝐭𝐢𝐧𝐠
+## 🔫 𝐓𝐫𝐨𝐮𝐛𝐥𝐞𝐬𝐡𝐨𝐨𝐭𝐢𝐧𝐠
 - [[공통] 브랜치에서 push 했는데 dev로 바로 병합된다?](241118-remote)
 - [[공통] Cross-Origin WebSocket에서 쿠키 전송 문제: 삽질 기록과 해결](241120-cookie-websocket)
 - [[FE] Cannot find package 'prettier-plugin-tailwindcss'](241111-cannot-find-package-'prettier-plugin-tailwindcss')
@@ -43,7 +43,7 @@
 - [10월 28일 | 킥오프 미팅](10월-28일-킥오프-미팅)
 - [10월 31일 | 멘토링 일지](10월-31일-멘토링)
 
-## [🔗] 𝐑𝐞𝐟𝐞𝐫𝐞𝐧𝐜𝐞 𝐋𝐢𝐧𝐤𝐬
+## 📎 𝐑𝐞𝐟𝐞𝐫𝐞𝐧𝐜𝐞 𝐋𝐢𝐧𝐤𝐬
 - [유저 스토리는 무엇인가?](https://yozm.wishket.com/magazine/detail/754/)
 - [GitFlow vs Trunk-based 협업 방식](https://youtu.be/EV3FZ3cWBp8?si=n-of5AOkCgzYJduu)
 - [The Front End Developer/Engineer Handbook 2024](https://frontendmasters.com/guides/front-end-handbook/2024/)
