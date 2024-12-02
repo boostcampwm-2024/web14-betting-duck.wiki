@@ -32,6 +32,7 @@
 - [[석호] Redis Streams 구현](Redis-Streams-구현)
 - [[지호] 비교적 정적인 UI에서의 불필요한 리렌더링 방지 - React.memo를 통한 메모이제이션](불필요한-리렌더링-방지-React.memo를-이용한-메모이제이션)
 - [[석호] SSL 인증서 발급 및 적용](SSL-인증서-발급-및-적용)
+- [[동교] 베팅덕에 적용한 다양한 캐시 전략](betting-duck-cache-strategy)
 
 ## 🔫 𝐓𝐫𝐨𝐮𝐛𝐥𝐞𝐬𝐡𝐨𝐨𝐭𝐢𝐧𝐠
 - [[공통] 브랜치에서 push 했는데 dev로 바로 병합된다?](241118-remote)
