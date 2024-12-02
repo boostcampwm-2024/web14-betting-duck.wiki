@@ -34,6 +34,7 @@
 - [[석호] SSL 인증서 발급 및 적용](SSL-인증서-발급-및-적용)
 - [[동교] 베팅덕에 적용한 다양한 캐시 전략](betting-duck-cache-strategy)
 - [[동교] 레디스의 메모리 설정 최적화](redis-memory)
+- [[동교] 베팅 프로세스 흐름도](betting-process-flow)
 
 ## 🔫 𝐓𝐫𝐨𝐮𝐛𝐥𝐞𝐬𝐡𝐨𝐨𝐭𝐢𝐧𝐠
 - [[공통] 브랜치에서 push 했는데 dev로 바로 병합된다?](241118-remote)
