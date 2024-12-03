@@ -20,22 +20,38 @@
 - [그라운드 룰](그라운드-룰)
 
 ## 🎁 𝐓𝐞𝐜𝐡𝐧𝐢𝐜𝐚𝐥 𝐒𝐡𝐚𝐫𝐢𝐧𝐠
-#### 메인 페이지
+#### 프로젝트 초기 세팅
 - [[정민] Package를 선택하는 기준](Package를-선택하는-기준)
 - [[정민] Nextjs가 구려요](Nextjs-suck)
-- [[정민] 브라우저에서 렌더가 일어나는 방식](browser-render)
-- [[정민] Layered frontend application](Layered-frontend-application)
 - [[지호] commit message에 이슈 번호 추가 자동화 하기](commit-message에-이슈-번호-추가-자동화-하기)
-- [[정민] 채팅 시스템을 위한 IRC 프로토콜](internet-relay-chat-protocl)
-- [[석호] Redis에서의 트랜잭션](Redis에서의-트랜잭션)
-- [[동교] Redis에서 O(N) 관련 명령어는 주의하기](Redis-O(N)-command)
-- [[동교] 실시간 베팅에서 레디스 원자성 테스트](Redis-concurrency-test)
-- [[석호] Redis Streams 구현](Redis-Streams-구현)
-- [[지호] 비교적 정적인 UI에서의 불필요한 리렌더링 방지 - React.memo를 통한 메모이제이션](불필요한-리렌더링-방지-React.memo를-이용한-메모이제이션)
 - [[석호] SSL 인증서 발급 및 적용](SSL-인증서-발급-및-적용)
+
+#### 메인 페이지
+
+#### 로그인/회원가입/게스트 로그인
+
+#### 베팅 생성
+- [[지호] 비교적 정적인 UI에서의 불필요한 리렌더링 방지 - React.memo를 통한 메모이제이션](불필요한-리렌더링-방지-React.memo를-이용한-메모이제이션)
+
+#### 베팅 대기
+
+#### 채팅
+- [[정민] 채팅 시스템을 위한 IRC 프로토콜](internet-relay-chat-protocl)
+
+#### 베팅 진행(사용자/관리자)
+
+#### BE
+- [[석호] Redis에서의 트랜잭션](Redis에서의-트랜잭션)
+- [[석호] Redis Streams 구현](Redis-Streams-구현)
 - [[동교] 베팅덕에 적용한 다양한 캐시 전략](betting-duck-cache-strategy)
 - [[동교] 레디스의 메모리 설정 최적화](redis-memory)
 - [[동교] 베팅 프로세스 흐름도](betting-process-flow)
+- [[동교] Redis에서 O(N) 관련 명령어는 주의하기](Redis-O(N)-command)
+- [[동교] 실시간 베팅에서 레디스 원자성 테스트](Redis-concurrency-test)
+
+- [[정민] 브라우저에서 렌더가 일어나는 방식](browser-render)
+- [[정민] Layered frontend application](Layered-frontend-application)
+
 
 ## 🔫 𝐓𝐫𝐨𝐮𝐛𝐥𝐞𝐬𝐡𝐨𝐨𝐭𝐢𝐧𝐠
 - [[공통] 브랜치에서 push 했는데 dev로 바로 병합된다?](241118-remote)
