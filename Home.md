@@ -42,4 +42,4 @@ CSR(Client-Side Rendering) 방식의 프로젝트에서 소켓 연결을 useEffe
 
 해당 에러를 겪으며, Redis의 메모리 최적화 방법을 고민했습니다. max-memory, max-memory-policy 설정하고, ziplist를 활용해 연속된 메모리 구조로 데이터 저장 효율을 높였습니다.
 
-- 해당 링크 https://github.com/boostcampwm-2024/web14-betting-duck/wiki/redis-memory
+- [레디스 메모리 설정 최적화]()
