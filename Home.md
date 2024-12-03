@@ -1,19 +1,3 @@
-# 🐤 베팅덕
-베팅덕(betting duck)은 오리(토큰)를 가지고 베팅해서 승부 예측을 할 수 있고, 토큰을 모아 나만의 연못을 꾸밀 수 있는 신개념 베팅 서비스입니다.
-
-## 팀 소개
-### 프로젝트 위키
-![image](https://github.com/user-attachments/assets/216357e5-e62c-4251-9234-6191ba9352f1)
-
-프로젝트에 관한 자세한 글은 [🔗 프로젝트 위키](https://github.com/boostcampwm-2024/web14-boostproject/wiki)를 참고해주세요.
-
-### 팀원 소개
-안녕하세요! 저희는 FE 2명, BE 2명으로 최적의 밸런스를 자랑하는 팀입니다!
-저희 팀원들을 소개합니다.
-<img src="https://github.com/user-attachments/assets/53314e4f-19ce-44a4-ab16-97f11c6d0aa7" width="100" height="100" style="border-radius: 50%;" alt="이석호">|<img src="https://github.com/user-attachments/assets/177efdb0-c65f-495f-9ab2-bdfab7c5ca94" width="100" height="100" style="border-radius: 50%;" alt="정동교">|<img src="https://github.com/user-attachments/assets/e10e662d-63d9-4530-8b9a-6cb72132aba5" width="100" height="100" style="border-radius: 50%;" alt="정지호">|<img src="https://github.com/user-attachments/assets/31a2d926-f044-4796-a1ac-2a9f7da0e809" width="100" height="100" style="border-radius: 50%;" alt="최정민">
-|-- | -- | -- | --
-[[BE] J184 이석호](https://github.com/LLagoon3) | [[BE] J221 정동교](https://github.com/dngyj) | [[FE] J230 정지호](https://github.com/stop0ho) | [[FE] J262 최정민](https://github.com/sunub)
-
 ## 기술적인 경험
 
 ### 마이페이지에서의 경험
@@ -97,4 +81,4 @@ CSR(Client-Side Rendering) 방식의 프로젝트에서 소켓 연결을 useEffe
 
 결과적으로 API 응답 시간을 300ms대로 개선하였습니다.
 
-[[베팅 종료 API 개선하기](https://github.com/boostcampwm-2024/web14-betting-duck/wiki/Home/%5B%3Chttps://github.com/boostcampwm-2024/web14-betting-duck/wiki/%EB%B2%A0%ED%8C%85-%EC%A2%85%EB%A3%8C-API-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0%3E%5D(%3Chttps://github.com/boostcampwm-2024/web14-betting-duck/wiki/%EB%B2%A0%ED%8C%85-%EC%A2%85%EB%A3%8C-API-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0%3E))]([https://github.com/boostcampwm-2024/web14-betting-duck/wiki/베팅-종료-API-개선하기](https://github.com/boostcampwm-2024/web14-betting-duck/wiki/%EB%B2%A0%ED%8C%85-%EC%A2%85%EB%A3%8C-API-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0))
+[베팅 종료 API 개선하기](https://github.com/boostcampwm-2024/web14-betting-duck/wiki/%EB%B2%A0%ED%8C%85-%EC%A2%85%EB%A3%8C-API-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
