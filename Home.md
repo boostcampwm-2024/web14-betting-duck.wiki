@@ -87,6 +87,8 @@ CSR(Client-Side Rendering) 방식의 프로젝트에서 소켓 연결을 useEffe
 
 ### 결과 정산 페이지에서 겪은 경험
 
+![결과 페이지](https://github.com/user-attachments/assets/c338f5de-e372-4de1-9ca8-3183fcaf59d4)
+
 #### [BE] 베팅 종료 API 최적화
 
 베팅이 종료될 때, 호출하는 API의 응답 시간이 너무 오래(약 1400ms) 걸린다는 문제가 있었습니다. 
