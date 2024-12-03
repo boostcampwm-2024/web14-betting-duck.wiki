@@ -65,7 +65,7 @@
 
 3\. volatile-lru: 만료 시간이 설정된 키에서 LRU 정책으로 제거.
 
-기본 설정은 noeviction이다. (위에서 레디스가 터진 이유..) 내가 참여하는 서비스에서는 allkeys-lru를 설정했다. 
+기본 설정은 noeviction이다. (위에서 레디스가 터진 이유..) 서비스에서는 allkeys-lru를 설정했다. 
 
 <br>
 
