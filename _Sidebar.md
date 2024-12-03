@@ -39,6 +39,7 @@
 - [[정민] 채팅 시스템을 위한 IRC 프로토콜](internet-relay-chat-protocl)
 
 #### 베팅 진행(사용자/관리자)
+- [[FE] 소켓 이벤트가 무한리필 되는 문제 해결하기](소켓-이벤트가-무한리필-되는-문제-해결하기)
 
 #### BE
 - [[석호] Redis에서의 트랜잭션](Redis에서의-트랜잭션)
@@ -58,7 +59,6 @@
 - [[공통] 브랜치에서 push 했는데 dev로 바로 병합된다?](241118-remote)
 - [[공통] Cross-Origin WebSocket에서 쿠키 전송 문제: 삽질 기록과 해결](241120-cookie-websocket)
 - [[FE] Cannot find package 'prettier-plugin-tailwindcss'](241111-cannot-find-package-'prettier-plugin-tailwindcss')
-- [[FE] 소켓 이벤트가 무한리필 되는 문제 해결하기](소켓-이벤트가-무한리필-되는-문제-해결하기)
 - [[BE] NestJS에서의 @Injectable() - WebSocketGateway 싱글톤 이슈](241119-Injectable)
 
 ## 📎 𝐑𝐞𝐟𝐞𝐫𝐞𝐧𝐜𝐞 𝐋𝐢𝐧𝐤𝐬
