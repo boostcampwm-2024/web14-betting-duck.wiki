@@ -71,14 +71,14 @@ window.addEventListener('storage', (e) => {
 
 또한 사용자가 어떤 데이터인지 정확하게 알 수 없게 만들고 수정할 수 없게 만들기 위해서 세션 스토리지에 저장할 데이터를 암호화하고 난 후의 데이터를 실제 세션 스토리지에 저장하는 과정을 가져야 했다.
 
+![session_data](https://github.com/user-attachments/assets/2ce88d16-45a5-4669-803b-af5d1c19c6cb)
+
 ### 이러한 방법을 겪고 난 후 깨달은 단점
 
 - 백엔드분들에게 API 요청을 하지 않고 서버와 연관이 있는 데이터를 관리한 다는 것은 너무 많은 관리를 필요로 한다.
 - 세션 스토리지를 사용하기 위해서 너무 
 
 많은 작업을 하는 것 같고 이러한 데이터를 서버와의 데이터와 일치하게 하기 위해서는 결국 서버 통신이 필요하다는 점
-
-![session_data](https://github.com/user-attachments/assets/2ce88d16-45a5-4669-803b-af5d1c19c6cb)
 
 ### 이와 같은 상태 관리에 대한 멘토링 내용
 
