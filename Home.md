@@ -14,7 +14,7 @@
 |-- | -- | -- | --
 [[BE] J184 이석호](https://github.com/LLagoon3) | [[BE] J221 정동교](https://github.com/dngyj) | [[FE] J230 정지호](https://github.com/stop0ho) | [[FE] J262 최정민](https://github.com/sunub)
 
-## 기술적인 고민
+## 기술적인 경험
 
 ### 마이페이지에서의 경험
 
