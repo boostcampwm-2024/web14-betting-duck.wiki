@@ -26,6 +26,8 @@
 
 - [vite build시 일어나는 작업들](vite-build-works)
 
+---
+
 ### 로그인페이지와 투표 생성 페이지에서의 경험
 
 ![391462264-47ad7487-cf49-4661-bf2f-252083bf2788](https://github.com/user-attachments/assets/78e47bd4-fbb2-4257-8586-e6d0ad4ce261)
@@ -44,6 +46,8 @@
 
 > 베팅 생성 페이지는 사용자가 직접 제목, 케이스1, 케이스2, 타이머, 최소 금액을 설정할 수 있도록 구성되었습니다.<br />다양한 입력 폼이 존재하기 때문에 상태 관리와 렌더링 최적화를 통해 입력 과정에서의 성능 저하를 최소화하였습니다.<br />또한, 유효성 검증을 적용하여 유효한 입력 값만 제출될 수 있도록 구현함으로써 잘못된 데이터가 서버로 전달되지 않도록 방지했습니다.<br />이러한 설계를 통해 FE와 BE 간 안전하고 신뢰성 있는 데이터 통신을 보장합니다.
 >
+
+---
 
 ### 소켓을 활용하여 투표 창을 만들며 겪은 경험
 
@@ -78,3 +82,17 @@ CSR(Client-Side Rendering) 방식의 프로젝트에서 소켓 연결을 useEffe
 베팅 데이터 저장에는 **Write Through**를 적용해 데이터 정합성을 유지했으며, 실시간 베팅 정보 관리에는 **Write Back**을 활용해 쓰기 부하를 줄이면서 실시간성을 보장했습니다.
 
 - [다양한 캐시 전략 사용](https://github.com/boostcampwm-2024/web14-betting-duck/wiki/betting-duck-cache-strategy)
+
+---
+
+### 결과 정산 페이지에서 겪은 경험
+
+#### [BE] 베팅 종료 API 최적화
+
+베팅이 종료될 때, 호출하는 API의 응답 시간이 너무 오래(약 1400ms) 걸린다는 문제가 있었습니다. 
+
+메시지 큐와 Redis의 Set을 사용하여 해당 API에 대한 최적화를 진행하였습니다.
+
+결과적으로 API 응답 시간을 300ms대로 개선하였습니다.
+
+[[베팅 종료 API 개선하기](https://github.com/boostcampwm-2024/web14-betting-duck/wiki/Home/%5B%3Chttps://github.com/boostcampwm-2024/web14-betting-duck/wiki/%EB%B2%A0%ED%8C%85-%EC%A2%85%EB%A3%8C-API-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0%3E%5D(%3Chttps://github.com/boostcampwm-2024/web14-betting-duck/wiki/%EB%B2%A0%ED%8C%85-%EC%A2%85%EB%A3%8C-API-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0%3E))]([https://github.com/boostcampwm-2024/web14-betting-duck/wiki/베팅-종료-API-개선하기](https://github.com/boostcampwm-2024/web14-betting-duck/wiki/%EB%B2%A0%ED%8C%85-%EC%A2%85%EB%A3%8C-API-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0))
