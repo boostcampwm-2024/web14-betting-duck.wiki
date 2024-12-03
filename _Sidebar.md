@@ -60,6 +60,7 @@
 #### 전역
 - [[정민] 브라우저에서 렌더가 일어나는 방식](browser-render)
 - [[정민] Layered frontend application](Layered-frontend-application)
+- [[정민] sessionStorage를 이용하여 전역 상태를 관리해도 될까?](session-storage)
 
 
 ## 🔫 𝐓𝐫𝐨𝐮𝐛𝐥𝐞𝐬𝐡𝐨𝐨𝐭𝐢𝐧𝐠
