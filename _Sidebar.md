@@ -39,6 +39,8 @@
 - [[정민] 채팅 시스템을 위한 IRC 프로토콜](internet-relay-chat-protocl)
 - [[정민, 지호] 소켓 이벤트가 무한리필 되는 문제 해결하기](소켓-이벤트가-무한리필-되는-문제-해결하기)
 - [[석호] 베팅 종료 API 개선하기](베팅-종료-API-개선하기)
+- [[동교] 베팅 프로세스 흐름도](betting-process-flow)
+- [[동교] 실시간 베팅에서 레디스 원자성 테스트](Redis-concurrency-test)
 
 #### BE
 - [[석호] Redis에서의 트랜잭션](Redis에서의-트랜잭션)
@@ -46,9 +48,7 @@
 - [[석호] Redis를 이용한 메시지 큐 구현(2)](Redis-Streams-구현)
 - [[동교] 베팅덕에 적용한 다양한 캐시 전략](betting-duck-cache-strategy)
 - [[동교] 레디스의 메모리 설정 최적화](redis-memory)
-- [[동교] 베팅 프로세스 흐름도](betting-process-flow)
 - [[동교] Redis에서 O(N) 관련 명령어는 주의하기](Redis-O(N)-command)
-- [[동교] 실시간 베팅에서 레디스 원자성 테스트](Redis-concurrency-test)
 
 #### FE
 - [[정민] 브라우저에서 렌더가 일어나는 방식](browser-render)
