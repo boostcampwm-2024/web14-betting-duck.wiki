@@ -49,6 +49,7 @@
 - [[동교] Redis에서 O(N) 관련 명령어는 주의하기](Redis-O(N)-command)
 - [[동교] 실시간 베팅에서 레디스 원자성 테스트](Redis-concurrency-test)
 
+#### 전역
 - [[정민] 브라우저에서 렌더가 일어나는 방식](browser-render)
 - [[정민] Layered frontend application](Layered-frontend-application)
 
