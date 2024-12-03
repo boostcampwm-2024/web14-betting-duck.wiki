@@ -56,7 +56,7 @@ CSR(Client-Side Rendering) 방식의 프로젝트에서 소켓 연결을 useEffe
 
 #### [BE] 실시간 베팅 처리를 하며 겪은 경험
 
-<img width="147" alt="스크린샷 2024-12-03 오후 4 32 12" src="https://github.com/user-attachments/assets/e43b9a62-bc61-4a77-9a1a-973a0a77985c">
+![화면 기록 2024-12-02 오후 4 38 34](https://github.com/user-attachments/assets/6edc004d-6edc-4894-8388-25f7d87fa00d)
 
 실시간 베팅 처리에서 Redis와 HINCRBY 명령어를 활용해 동시성 문제를 해결했습니다. Redis의 단일 스레드 기반 특성과 HINCRBY의 원자성을 활용해 데이터 업데이트 과정에서 발생할 수 있는 불일치를 방지했습니다. 이를 검증하기 위해 100만 번의 동시 요청을 처리하는 테스트를 진행하며 안정성을 확인했습니다.
 
