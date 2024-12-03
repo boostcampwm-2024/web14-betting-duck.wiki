@@ -25,3 +25,21 @@
 이 문제의 구체적인 원인은 Vite가 기본적으로 이러한 3D 에셋 파일들을 처리하는 방식에 있었습니다. 우리는 Vite의 설정을 수정하여 이 문제를 해결할 수 있었습니다. 문제 해결 과정과 상세한 설정 방법은 아래 링크에서 확인하실 수 있습니다
 
 - [vite build시 일어나는 작업들](vite-build-works)
+
+### 소켓을 활용하여 투표 창을 만들며 겪은 경험
+
+![391462948-cd66e73b-4fbe-47b8-9a02-e331bd0d6166](https://github.com/user-attachments/assets/4a49bf7e-41a3-417b-ab80-76ef83d1907b)
+
+#### [FE] 잘못된 소켓 연결 관리로 인한 서버 다운
+
+CSR(Client-Side Rendering) 방식의 프로젝트에서 소켓 연결을 useEffect로 관리했지만, 클린업 함수에서 소켓 연결이 제대로 종료되지 않아 불필요한 연결이 계속 유지되는 문제가 발생했습니다. 이로 인해 컴포넌트 언마운트나 의존성 배열 변경 시 기존 소켓 연결이 누적되어 메모리 누수와 서버 리소스 낭비로 이어졌습니다. 문제를 해결하기 위해 useEffect의 클린업 함수 작동 원리, 비동기 작업 처리 시 클린업 구현 방법, 상태 초기화를 확실히 보장하는 방법을 학습하고 적용하여 소켓 연결 관리 문제를 해결했습니다.
+
+#### [BE] 레디스 메모리 설정 최적화
+
+<img width="659" alt="스크린샷 2024-12-03 오후 4 21 07" src="https://github.com/user-attachments/assets/1636932d-7a79-4b96-95cf-13c9b56a2662">
+
+이전까지 Redis의 maxmemory와 maxmemory-policy 설정을 따로 해두지 않았습니다. 그러다 보니, 위의 비정상 소켓 이벤트에 대처할 수 없었고, Redis 메모리 관리 실패로 인해 OOM 문제가 발생했습니다.
+
+해당 에러를 겪으며, Redis의 메모리 최적화 방법을 고민했습니다. max-memory, max-memory-policy 설정하고, ziplist를 활용해 연속된 메모리 구조로 데이터 저장 효율을 높였습니다.
+
+- 해당 링크 https://github.com/boostcampwm-2024/web14-betting-duck/wiki/redis-memory
