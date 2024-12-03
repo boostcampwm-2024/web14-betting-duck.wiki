@@ -53,3 +53,19 @@ CSR(Client-Side Rendering) 방식의 프로젝트에서 소켓 연결을 useEffe
 해당 에러를 겪으며, Redis의 메모리 최적화 방법을 고민했습니다. max-memory, max-memory-policy 설정하고, ziplist를 활용해 연속된 메모리 구조로 데이터 저장 효율을 높였습니다.
 
 - [레디스 메모리 설정 최적화](redis-memory)
+
+#### [BE] 실시간 베팅 처리를 하며 겪은 경험
+
+<img width="147" alt="스크린샷 2024-12-03 오후 4 32 12" src="https://github.com/user-attachments/assets/e43b9a62-bc61-4a77-9a1a-973a0a77985c">
+
+실시간 베팅 처리에서 Redis와 HINCRBY 명령어를 활용해 동시성 문제를 해결했습니다. Redis의 단일 스레드 기반 특성과 HINCRBY의 원자성을 활용해 데이터 업데이트 과정에서 발생할 수 있는 불일치를 방지했습니다. 이를 검증하기 위해 100만 번의 동시 요청을 처리하는 테스트를 진행하며 안정성을 확인했습니다.
+
+- [Wiki | Redis HINCRBY로 동시성 문제 해결](https://github.com/boostcampwm-2024/web14-betting-duck/wiki/Redis-concurrency-test)
+
+#### [BE] 다양한 캐시 전략 적용
+
+**시스템 성능 최적화와 데이터 일관성 유지의 균형을 위해 다양한 캐시 전략을 설계하고 구현했습니다.**
+
+베팅 데이터 저장에는 **Write Through**를 적용해 데이터 정합성을 유지했으며, 실시간 베팅 정보 관리에는 **Write Back**을 활용해 쓰기 부하를 줄이면서 실시간성을 보장했습니다.
+
+- [다양한 캐시 전략 사용](https://github.com/boostcampwm-2024/web14-betting-duck/wiki/betting-duck-cache-strategy)
