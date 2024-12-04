@@ -2,6 +2,8 @@
 
 레디스는 따로 메모리 관련 설정을 해두지 않으면, 메모리가 넘치게 되어 운영체제의 OOM(Out of Memory) Killer 가 동작해 레디스를 종료시키는 경우가 생긴다.
 
+<img width="600" alt="스크린샷 2024-12-04 오후 7 23 41" src="https://github.com/user-attachments/assets/478175f5-3ba9-4945-af30-0c5b753fcac2">
+
 실제로 이번 개발 과정에서도 위 에러를 만났다.
 
 
